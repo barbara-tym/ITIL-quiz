@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101112">
+<title>ITIL · quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+<header><span class="brandmark">i</span><span class="brand">ITIL</span></header><div class="lock-banner" id="lockScreen"><span>Hasło</span><form id="unlockForm"><input id="passwordInput" type="password" placeholder="Wpisz hasło" autocomplete="current-password" aria-label="Hasło"><button type="submit">Odblokuj</button><small id="lockError"></small></form></div>
+<span id="totalLabel" hidden></span><section class="quiz" aria-label="Quiz ITIL">
+<div class="quiz-top"><span class="question-no" id="questionNo">01 / 407</span><span id="cycleText" hidden></span></div>
+<h1 id="term">Ładowanie…</h1>
+<div class="answers" id="answers"></div>
+<div class="feedback" id="feedback" aria-live="polite"></div><button id="next" class="next" hidden>Next <span>→</span></button>
+
+</section>
+<details class="progress-panel">
+<summary><span class="summary-count"><b id="mastered">0</b> opanowane <i></i> <b id="remaining">407</b> pozostałe <span class="chevron">⌄</span></span></summary>
+<div class="panel-content">
+<div class="stats"><div class="stat"><span>Opanowane</span><strong id="masteryPercent">0%</strong></div><div class="stat"><span>Do przerobienia</span><strong id="remainingCopy">407</strong></div><div class="stat"><span>Dziś</span><strong id="today">0</strong><small id="trend">odpowiedzi</small></div></div>
+<div class="activity"><div class="activity-head"><span>Aktywność</span><small id="weekTotal">0 w tym tygodniu</small></div><div class="week" id="week"></div><p class="trend-detail" id="trendDetail">Odpowiedz na kilka pytań, aby zobaczyć trend.</p><span id="trendTitle" hidden></span></div>
+</div>
+</details>
+</main>
+<script src="questions.js"></script><script src="app.js"></script>
+</body></html>
+
+
+
+
+
+
